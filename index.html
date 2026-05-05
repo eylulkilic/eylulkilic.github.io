@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yesimcetakilar | Bağlantılar</title>
+    <meta name="description" content="Yesimcetakilar sosyal medya ve iletişim bağlantıları.">
+    <!-- Google Fonts: Outfit for a premium, modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+    </div>
+
+    <main class="container">
+        <!-- Profile Section -->
+        <header class="profile-section">
+            <div class="profile-img-container">
+                <img src="assets/yesimcetakilar_logo.png" alt="Yesimcetakilar Logo" class="profile-img">
+            </div>
+            <h1 class="brand-title">Yesimcetakilar</h1>
+            <p class="brand-subtitle">Zarafet sizinle olsun ✨</p>
+        </header>
+
+        <!-- IBAN Section -->
+        <section class="iban-section hidden" id="kermes-iban-section">
+            <div class="iban-header">
+                <i class="fa-solid fa-store"></i>
+                <h2>Ödeme</h2>
+            </div>
+            <p class="iban-desc">Alışverişleriniz için aşağıdaki IBAN numarasına ödeme yapabilirsiniz.
+                Kopyalamak için tıklayın.</p>
+
+            <button class="iban-card" id="copy-iban-btn" data-iban="TR12 3456 7890 1234 5678 9012 34">
+                <div class="iban-details">
+                    <span class="bank-name">Eylül Kılıç</span>
+                    <span class="iban-number" id="iban-text">TR24 0001 0090 1080 0080 3050 01</span>
+                </div>
+                <div class="copy-icon">
+                    <i class="fa-regular fa-copy" id="copy-icon-img"></i>
+                </div>
+            </button>
+            <div id="toast-message" class="toast hidden">IBAN kopyalandı!</div>
+        </section>
+
+        <!-- Links Section -->
+        <section class="links-section">
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/yesimcetakilar?igsh=MW1qazNlZTVmNTA2Mw%3D%3D" id="link-instagram"
+                target="_blank" rel="noopener noreferrer" class="link-card">
+                <div class="link-icon"><i class="fa-brands fa-instagram"></i></div>
+                <span class="link-title">Instagram</span>
+                <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+
+            <!-- Tiktok -->
+            <a href="https://www.tiktok.com/@yesimcetakilar?_r=1&_t=ZS-96790sjClHB" id="link-tiktok" target="_blank"
+                rel="noopener noreferrer" class="link-card">
+                <div class="link-icon"><i class="fa-brands fa-tiktok"></i></div>
+                <span class="link-title">TikTok</span>
+                <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+
+            <!-- Gardrops -->
+            <a href="https://www.gardrops.com/aryabasak" id="link-gardrops" target="_blank" rel="noopener noreferrer"
+                class="link-card">
+                <div class="link-icon"><i class="fa-solid fa-bag-shopping"></i></div>
+                <span class="link-title">Gardrops</span>
+                <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
